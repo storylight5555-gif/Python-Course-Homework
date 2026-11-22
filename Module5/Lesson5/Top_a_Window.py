@@ -1,0 +1,16 @@
+from tkinter import *
+root = Tk()
+root.title("Main Window")
+root.geometry("400x300")
+def top_window():
+    new_window = Toplevel(root)
+    new_window.title("New Window")
+    new_window.geometry("200x200")
+    lbl = Label(new_window, text="This is a new window", font=("Arial", 12))
+    lbl.pack()
+    new_window.mainloop()
+l = Label(root, text="This is the main window", font=("Arial", 16))
+l.pack()
+button = Button(root, text="Open New Window", command=top_window)
+button.pack()
+root.mainloop()
