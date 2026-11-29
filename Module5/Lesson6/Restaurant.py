@@ -39,7 +39,12 @@ class Restaurant_ordering_system:
         canvas = tk.Canvas(root, width=bg_width, height=bg_height)
         canvas.pack()
         original_image = tk.PhotoImage(file="C:\\Users\\karth\\OneDrive\\Desktop\\Python Course\\Module5\\Lesson6\\1.png")
-        background_image = original_image.subsample(original_image.width(),original_image.height())
+        factor_x = max(1, original_image.width() // bg_width)
+
+        factor_y = max(1, original_image.height() // bg_height)
+
+        background_image = original_image.subsample(factor_x, factor_y)
+        #background_image = original_image.subsample(original_image.width(),original_image.height())
         canvas.create_image(0, 0, anchor=tk.NW, image=background_image)
         canvas.image = background_image
     def update_menu_prices(self, *args):
