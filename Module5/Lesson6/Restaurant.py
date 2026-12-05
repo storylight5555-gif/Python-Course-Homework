@@ -16,7 +16,7 @@ class Restaurant_ordering_system:
         self.setup_background(root)
         frame = ttk.Frame(root)
         frame.place(relx=0.5, rely=0.5, anchor=tk.CENTER)
-        ttk.Label(frame, text="Restaurant Ordering System", font=("Arial", 16)).grid(row=0, columnspan=3)
+        ttk.Label(frame, text="Restaurant Ordering System", font=("Arial", 16)).grid(row=0, column=0, columnspan=3, padx=10, pady=15, sticky="ew")
         self.menulabels = {}
         self.menu_quantitys = {}
         for i, (item, price) in enumerate(self.menu_items.items()):
